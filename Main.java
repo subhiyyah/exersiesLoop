@@ -1,0 +1,80 @@
+import java.util.Scanner;
+
+public class Main
+{
+    public static void main(String [] args){
+        Scanner input=new Scanner(System.in);
+        //ex 1
+        //write a program that prints the number form 1 to 100 such that
+        //if the number is a multple of 3 ,you need to print fizz ihntead of that number
+        //if the number is a multple of both 3 and 5 you need to print FizzBuzz
+//        for (int i =1;i<=100;i++){
+//            System.out.println(i);
+//            if(i%3==0&&i%5==0){
+//                System.out.print("FizzBuzz  ");
+//            }else if(i%3==0){
+//                System.out.print("Fizz  ");
+//            }
+//        }
+        //ex write a java program to reverse a string
+//        int count=0;
+//        System.out.println("enter the story to reverse");
+//        String story=input.nextLine();
+//        count = story.length() - 1;
+//        for(int i=0;i<=story.length()-1;i++) {
+//
+//           int re=count-i;
+//            System.out.print(story.charAt(re));
+//
+//
+//
+//
+//
+//        }
+        //ex 3 write a program to find the factorial value of any number entered through the keyboard
+
+//         System.out.println("enter the number to be a factorial");
+//         int num=input.nextInt();
+//         int fac=1;
+//
+//         int i=1;
+//         while(num!=0) {
+//             fac=fac*i;
+//             i++;
+//             num--;
+//         }System.out.println(fac);
+
+        //ex4  two numbers are entered through the keyboard write a program to find the value of one number raised to the power of another
+//        System.out.println("enter two number");
+//        int num1=input.nextInt();
+//        int num2=input.nextInt();
+//        int pow=1;
+//        int sum = 1;
+//        for(int i =0;i<num2;i++){
+//            pow=num1*num1;
+//            sum=sum*pow;
+//            num2--;
+//            System.out.println(sum);
+
+        //ex 5
+        //ex write a program that reads a set of integers and then prints the sum of the even and odd integers
+        System.out.println("hello");
+        int num=0;
+        int sumEven=0;
+        int sumOdd=0;
+        int num2=0;
+        do{
+            System.out.println(" enter the number , when you want to stop insert -1");
+             num2=input.nextInt();
+            if(num2%2==0) {
+                sumEven = num2 + sumEven;
+            }else if (num2%2 !=0){
+                sumOdd=num2+sumOdd;
+            }
+
+        }while(num2!=-1);
+        System.out.println("sum evern is "+ sumEven);
+        System.out.println("sum odd is "+ sumOdd);
+
+    }
+}
