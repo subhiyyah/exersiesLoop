@@ -7,15 +7,24 @@ public class Main {
         //write a program that prints the number form 1 to 100 such that
         //if the number is a multple of 3 ,you need to print fizz ihntead of that number
         //if the number is a multple of both 3 and 5 you need to print FizzBuzz
-//        for (int i =1;i<=100;i++){
-//            System.out.println(i);
-//            if(i%3==0&&i%5==0){
-//                System.out.print("FizzBuzz  ");
-//            }else if(i%3==0){
-//                System.out.print("Fizz  ");
-//            }
-//        }
-        //ex write a java program to reverse a string
+
+        for (int i = 1; i <= 100; i++) {
+            System.out.println(i);
+            if (i % 3 == 0 && i % 5==0) {
+                System.out.println("Fizz Buzz");
+                continue;
+
+
+            }else if (i % 3 == 0) {
+                System.out.println("Fizz ");
+            }else if(i % 5 == 0) {
+                System.out.println("Buzz");
+            }
+
+        }
+
+
+        //ex2 write a java program to reverse a string
 //        int count=0;
 //        System.out.println("enter the story to reverse");
 //        String story=input.nextLine();
@@ -139,5 +148,5 @@ public class Main {
 //            System.out.println("not a plaindrome");
 //        }
     }
-
+}
 
