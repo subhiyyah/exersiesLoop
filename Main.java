@@ -57,9 +57,9 @@ public class Main {
 //        int num1=input.nextInt();
 //        int num2=input.nextInt();
 //        int pow=1;
-//        for(int i =0;i<num2;i++){
-//            pow=num1*num1;
-//            num2--;
+//        for(int i =0;i<=num2;i++){
+//            pow*=num1;
+//            
 //            System.out.println(pow);
 
         //ex 5
